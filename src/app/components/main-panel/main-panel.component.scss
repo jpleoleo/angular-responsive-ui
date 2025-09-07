@@ -1,0 +1,14 @@
+@import '../../../styles/all-paths';
+
+.main-panel {
+  display: flex;
+  width: 100%;
+
+  .left-panel-container {
+    width: 240px;
+  }
+
+  .router-panel-container {
+    width: 100%;
+  }
+}
